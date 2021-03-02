@@ -1,3 +1,5 @@
+## Introduction
+
 MeshLab is composed of the following components:
 
 -  **meshlab**: the actual MeshLab application which contains rendering and GUI functionalities;
@@ -17,4 +19,9 @@ Right now, MeshLab provides six types of plugins:
 - **Edit** plugin: allows interacive editing of the mesh. All the edit plugins are listed in the `Edit` menu of MeshLab;
 - **IORaster** plugin: this type of plugin allows to add one or more supported file formats for loading rasters into MeshLab;
 - **Decorate** plugin: this type of plugin allows to render read-only decorators about meshes or any other object; All the decorators are listed inside the `Render` menu. The only exception is the `Shaders` submenu, which is populated by `Render` plugins;
-- **Render** plugin:
+- **Render** plugin: allows to customize some rendering process of a mesh model (e.g. with openGL shaders).
+
+## Plugins Abstract Classes
+
+![Plugin Diagram](img/class-diagram.png)
+
