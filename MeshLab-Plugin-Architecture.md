@@ -1,5 +1,3 @@
-# MeshLab Plugin Architecture
-
 MeshLab is composed of the following components:
 
 -  **meshlab**: the actual MeshLab application which contains rendering and GUI functionalities;
