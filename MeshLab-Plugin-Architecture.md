@@ -12,9 +12,9 @@ To develop a plugin is quite easy: you just need to inherit from a C++ abstract 
 
 Right now, MeshLab provides six types of plugins:
 
-- Filter plugin: this is the most common (and easy to implement) type of plugin. Filter plugins allow to create or process one or multiple meshes in MeshLab. All the filters listed in the `Filters` menu of MeshLab are implemented in one of the loaded plugins;
-- IOMesh plugin: this type of plugin allows to add one or more supported file formats for loading/saving meshes into MeshLab;
-- Edit plugin:
-- Decorate plugin:
-- IORaster plugin:
-- Render plugin:
+- **Filter** plugin: this is the most common (and easy to implement) type of plugin. Filter plugins allow to create or process one or multiple meshes in MeshLab. All the filters listed in the `Filters` menu of MeshLab are implemented in one of the loaded plugins;
+- **IOMesh** plugin: this type of plugin allows to add one or more supported file formats for loading/saving meshes into MeshLab;
+- **Edit** plugin: allows interacive editing of the mesh. All the edit plugins are listed in the `Edit` menu of MeshLab;
+- **IORaster** plugin: this type of plugin allows to add one or more supported file formats for loading rasters into MeshLab;
+- **Decorate** plugin: this type of plugin allows to render read-only decorators about meshes or any other object; All the decorators are listed inside the `Render` menu. The only exception is the `Shaders` submenu, which is populated by `Render` plugins;
+- **Render** plugin:
