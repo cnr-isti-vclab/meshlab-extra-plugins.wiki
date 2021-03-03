@@ -1,0 +1,4 @@
+- [MeshLabPlugin Architecture](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/MeshLab-Plugin-Architecture)
+- [Parameters](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/Parameters)
+- Plugin types
+  - [Filter Plugins](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/Filter-Plugins)
