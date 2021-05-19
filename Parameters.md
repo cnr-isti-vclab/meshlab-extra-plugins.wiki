@@ -1,8 +1,8 @@
-Each action of a MeshLab plugin may require some input parameters to be executed. Parameters are generally given by the user through the *Plugin Dialog*:
+Each action of a MeshLab filter plugin may require some input parameters to be executed. Parameters are generally given by the user through the *Plugin Dialog*:
 
 ![plugin_dialog_example](img/plugin_dialog_example.png)
 
-For example, in the dialog shown above, the plugin takes three parameters: Internal Radius, External Radius and Sides.
+For example, in the dialog shown above, the filter takes three parameters: Internal Radius, External Radius and Sides.
 
 Parameters may have different types, and their type is used both to select the type of value that can be stored and to select the widget that will be shown when the plugin dialog is shown.
 
