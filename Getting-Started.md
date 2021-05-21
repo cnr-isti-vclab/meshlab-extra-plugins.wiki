@@ -36,7 +36,7 @@ cmake ..
 make
 ```
 
-#### 3. Start developing a MeshLab plugin
+## Start developing a MeshLab plugin
 
 To start coding your plugin, we suggest to start from one of the [plugin examples](https://github.com/cnr-isti-vclab/meshlab-extra-plugins/tree/master/plugin_examples) of this repository. For example, if you want to develop a filter plugin, copy the `filter_example` directory, paste it into the path `src/meshlabplugins` of your meshlab repository, and rename the directory with the name of your plugin.
 
