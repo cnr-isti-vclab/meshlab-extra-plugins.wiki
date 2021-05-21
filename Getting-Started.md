@@ -5,7 +5,7 @@
 Before starting to develop a MeshLab plugin, you need to build MeshLab.
 MeshLab has only one major dependency, that is [Qt](https://www.qt.io/). To build MeshLab you need:
 
-- a C++11 compiler (we support GCC, CLang and MSVC);
+- a C++11 compiler (we support GCC, CLang and MSVC)
 - cmake
 - Qt properly installed in your system
 - git (to clone the MeshLab repository)
@@ -26,7 +26,7 @@ Note the `--recursive` parameter. MeshLab contains git submodules that will be d
 
 Once cloned the repository, move into the `src` directory, which contains the source code of MeshLab.
 
-Then, you can open the `CMakeLists.txt` file with your favourite IDE that supports CMake (e.g. [QtCreator](https://www.qt.io/product/development-tools), [CLion](https://www.jetbrains.com/clion/), [Visual Studio](https://visualstudio.microsoft.com/)). If anything has been installed correctly, the cmake configuration should be parsed successfully and you should be able to build meshlab.
+Then, you can open the `CMakeLists.txt` file with your favourite IDE that supports CMake (e.g. [QtCreator](https://www.qt.io/product/development-tools), [CLion](https://www.jetbrains.com/clion/), [Visual Studio](https://visualstudio.microsoft.com/)). If everything has been installed correctly, the cmake configuration should be parsed successfully and you should be able to build MeshLab.
 
 You can also build MeshLab from shell. Typically, to build cmake project you should run the following commands:
 ```
