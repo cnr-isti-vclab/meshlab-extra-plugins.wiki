@@ -3,7 +3,7 @@ Here you can learn how MeshLab is internally organized and how to start developi
 
 ## Contents
 
-- [MeshLabPlugin Architecture](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/MeshLab-Plugin-Architecture)
-- [Parameters](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/Parameters)
+- [MeshLabPlugin Architecture](https://github.com/cnr-isti-vclab/meshlab-extra-plugins/wiki/MeshLab-Plugin-Architecture)
+- [Parameters](https://github.com/cnr-isti-vclab/meshlab-extra-plugins/wiki/Parameters)
 - Plugin types
-  - [Filter Plugins](https://github.com/alemuntoni/meshlab-extra-plugins/wiki/Filter-Plugins)
+  - [Filter Plugins](https://github.com/cnr-isti-vclab/meshlab-extra-plugins/wiki/Filter-Plugins)
